@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surya - Developer Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body{
+            background-color: #1b1b2f;         /* Deep navy */
+            color: #eeeeee;
+            font-family: "Poppins", sans-serif;
+        }
+
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 50px;
+            background-color: #162447;       /* Dark blue */
+            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
+
+        nav .left{
+            font-size: 1.6rem;
+            font-weight: 700;
+            color: #e43f5a;
+        }
+
+        nav ul{
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        nav ul li{
+            cursor: pointer;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        nav ul li:hover{
+            color: #e43f5a;
+        }
+
+        /* MAIN SECTION FIXED */
+        .firstsection{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 100px 80px;
+        }
+
+        .leftsection{
+            width: 50%;
+            font-size: 3rem;
+            font-weight: 600;
+            line-height: 1.3;
+        }
+
+        .leftsection div{
+            color: #e43f5a;                 /* highlight */
+            font-weight: 700;
+        }
+
+        .rightsection{
+            width: 50%;
+            display: flex;
+            justify-content: center;
+        }
+
+        .rightsection img{
+            width: 90%;
+            height: auto;
+            filter: drop-shadow(0px 0px 20px #e43f5a);
+        }
+        .s{
+            color: #e43f5a;
+        }
+        .u{
+            color: burlywood;
+        }
+        .r{
+            color: chartreuse;
+        }
+        .y{
+            color: aqua;
+        }
+        .a{
+            color: brown;
+        }
+        nav ul li a :hover{
+            color: rgb(153,153,226);
+            
+        }
+        .secondsection{
+            max-width: 80vw;
+            margin: auto;
+            height:80vh;
+            display: flex;
+        }
+        .secondsection h1{
+            font-size: 1.4rem;
+        }
+        main hr{
+            border: 0;
+            background-color: #9c97f1;
+            height: 1px;
+            margin:40px 84px;
+        }
+        .text-gray{
+            color: gray;
+        }
+        .secondsection .box{
+            background: white;
+            width: 80vw;
+            height: 2px;
+            margin: 56px 0;
+            display:flex;
+        }
+        .secondsection.vertical{
+            height: 93px;
+            width: 1px;
+            background-color: white;
+            margin: 0 100px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Surya's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/">About</a></li>
+                    <li><a href="/">Services</a></li>
+                    <li><a href="/">Projects</a></li>
+                    <li><a href="/">Contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="firstsection">
+            <div class="leftsection">
+                I am <span class="s">s</span><span class="u">u</span><span class="r">r</span><span class="y">y</span><span class="a">a</span> and 
+                <div>I am passionate About</div>
+                <span id ="element" ></span>
+            </div>
+
+            <div class="rightsection">
+                <img src="https://static.vecteezy.com/system/resources/thumbnails/047/444/959/small/full-stack-developer-3d-illustration-full-stack-developer-working-on-project-3d-illustration-png.png">
+            </div>
+            
+        </section>
+
+    <hr>
+        <section class="secondsection">
+            <span class="text-gray">What i have done so far</span>
+            <h1> Work Experiance</h1>
+            <div class="box">
+                <div class="vertical"></div>
+                <div class="vertical"></div>
+                <div class="vertical"></div>
+                <div class="vertical"></div>
+            </div>
+        </section>
+    </main>
+    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+    <script>
+    var typed = new Typed('#element', {
+      strings: ['web developer, graphic desginer , Ai Ml'],
+      typeSpeed: 50,
+    });
+  </script>
+</body>
+</html>
